@@ -1,0 +1,14 @@
+# data and generated outputs (tens of GB): frames, depth maps, clouds, assets, renders, logs
+data/
+outputs/
+work/
+*.log
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# FoundationStereo checkout and weights
+third_party/
+
+# local assistant settings
+.codex/
