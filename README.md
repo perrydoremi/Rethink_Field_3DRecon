@@ -72,10 +72,11 @@ Rows 1, 2 and 3 have 425, 497 and 496 frames of 1200 × 1920 pixels, in filming 
 
 ## 🚀 Run
 
-All three rows and the block:
+All three rows and the block, or one row alone:
 
 ```bash
-scripts/run_all.sh
+scripts/run_all.sh          # row1, row2, row3 and the block
+scripts/run_all.sh row1     # one row, no block
 ```
 
 Or step by step:
