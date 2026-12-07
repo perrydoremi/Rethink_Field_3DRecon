@@ -68,7 +68,7 @@ data
     └── row3
 ```
 
-Rows 1, 2 and 3 have 425, 497 and 496 frames of 1200 × 1920 pixels, in filming order, from the left camera of a ZED X Mini on an Amiga robot. The pipeline reads only the `frame_*.png` files. Each `ground_truth` folder holds the marked trees and posts of the row; the pipeline does not use it. The `frames/o-snow` and `raw-videos` folders on Box are not needed either.
+Rows 1, 2 and 3 have 425, 497 and 496 frames of 1200 × 1920 pixels, in filming order, from the left camera of a ZED X Mini on an Amiga robot.
 
 ## 🚀 Run
 
