@@ -47,7 +47,7 @@ For a FoundationStereo checkout elsewhere, set `IMG2SIM_FOUNDATION_STEREO` to it
 
 ## 📊 Data
 
-Download the frames from [Box](https://cornell.box.com/s/fd0fdthy0521xqytl4io1lrpknammn2f). The paper uses the `o-sunny` folder (4.8 GB): open it, click **Download** to get `o-sunny.zip`, and unzip it as `data/apple_orchard`:
+Download the frames from [Box](https://cornell.box.com/s/f15dxwl7nuxrdvvtprk1ookj8364jz8g). The paper uses the folder `frames/o-sunny` (4.8 GB): open it, click **Download** to get `o-sunny.zip`, and unzip it as `data/apple_orchard`:
 
 ```bash
 mkdir -p data
@@ -68,7 +68,7 @@ data
     └── row3
 ```
 
-Rows 1, 2 and 3 have 425, 497 and 496 frames of 1200 × 1920 pixels, in filming order, from the left camera of a ZED X Mini on an Amiga robot. The pipeline reads only the `frame_*.png` files. Each `ground_truth` folder holds the stitched row picture with the marked trees and posts; the pipeline does not use it. The `o-sim` and `o-snow` folders on Box are not used in this paper.
+Rows 1, 2 and 3 have 425, 497 and 496 frames of 1200 × 1920 pixels, in filming order, from the left camera of a ZED X Mini on an Amiga robot. The pipeline reads only the `frame_*.png` files. Each `ground_truth` folder holds the marked trees and posts of the row; the pipeline does not use it. The `frames/o-snow` and `raw-videos` folders on Box are not needed either.
 
 ## 🚀 Run
 
